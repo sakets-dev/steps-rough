@@ -11,6 +11,22 @@ npm run dev
 
 To connect live store downloads, update `storeLinks` in `src/App.jsx`.
 
+## Mobile App Prototype
+
+The installable mobile-first app lives in `public/app`.
+
+Local URL:
+
+```text
+http://localhost:5173/app/
+```
+
+GitHub Pages URL:
+
+```text
+https://sakets-dev.github.io/steps-rough/app/
+```
+
 ## Deploy to GitHub Pages
 
 This repo includes a GitHub Actions workflow at `.github/workflows/deploy.yml`.

@@ -95,8 +95,7 @@ function App() {
       return;
     }
 
-    setToast(`${platform === "ios" ? "App Store" : "Google Play"} launch link is not connected yet.`);
-    window.setTimeout(() => setToast(""), 3200);
+    window.location.href = `${import.meta.env.BASE_URL}app/`;
   };
 
   const handleInvite = (event) => {
