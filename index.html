@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Step App is a competitive social fitness ecosystem for rankings, gym challenges, events, activity tracking, global chat, and AI nutrition."
+    />
+    <title>Step App | Competitive Fitness Communities</title>
+    <style>
+      body {
+        margin: 0;
+        background: #080908;
+      }
+
+      .boot-fallback,
+      .boot-error {
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        gap: 12px;
+        padding: 32px;
+        color: #fffaf0;
+        background: #080908;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        text-align: center;
+      }
+
+      .boot-fallback h1,
+      .boot-error h1 {
+        margin: 0;
+        color: #c7ff2e;
+        font-size: clamp(2rem, 8vw, 5rem);
+      }
+
+      .boot-fallback p,
+      .boot-error p {
+        max-width: 680px;
+        color: #b8b1a1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-fallback">
+        <h1>Step App is loading...</h1>
+        <p>If this message stays here, the JavaScript bundle did not start.</p>
+      </div>
+    </div>
+    <script>
+      window.addEventListener("error", function (event) {
+        var root = document.getElementById("root");
+        if (!root) return;
+        root.innerHTML =
+          '<main class="boot-error"><h1>Step App failed to load.</h1><p>' +
+          String(event.message || "Unknown browser error") +
+          "</p></main>";
+      });
+
+      window.addEventListener("unhandledrejection", function (event) {
+        var root = document.getElementById("root");
+        if (!root) return;
+        root.innerHTML =
+          '<main class="boot-error"><h1>Step App failed to load.</h1><p>' +
+          String((event.reason && event.reason.message) || event.reason || "Unknown async error") +
+          "</p></main>";
+      });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
