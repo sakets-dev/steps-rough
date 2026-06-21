@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090b09" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Step App" />
+    <title>Step App</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-frame">
+      <header class="topbar">
+        <div>
+          <span class="caption">Today</span>
+          <h1>Step App</h1>
+        </div>
+        <button class="profile-button" type="button" aria-label="Open profile">
+          <span>You</span>
+        </button>
+      </header>
+
+      <section class="score-card" aria-label="Daily step progress">
+        <div class="score-ring">
+          <div class="goal-chip">10K goal</div>
+          <div class="score-value">
+            <strong data-count="18420">0</strong>
+            <span>steps today</span>
+          </div>
+          <div class="over-chip">+84% over goal</div>
+        </div>
+        <div class="quick-stats">
+          <div>
+            <span>Calories</span>
+            <strong>642</strong>
+          </div>
+          <div>
+            <span>Distance</span>
+            <strong>12.4 km</strong>
+          </div>
+          <div>
+            <span>Streak</span>
+            <strong>10d</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="challenge-card">
+        <div class="section-head">
+          <div>
+            <span class="caption">Live race</span>
+            <h2>Vancouver 5K</h2>
+          </div>
+          <strong>18m</strong>
+        </div>
+        <div class="lanes">
+          <div class="lane">
+            <div class="lane-meta"><span>You</span><strong>4.8 km</strong></div>
+            <div class="track"><i style="--progress: 88%"></i></div>
+          </div>
+          <div class="lane">
+            <div class="lane-meta"><span>Player 1</span><strong>4.5 km</strong></div>
+            <div class="track"><i style="--progress: 78%"></i></div>
+          </div>
+          <div class="lane">
+            <div class="lane-meta"><span>Player 2</span><strong>4.1 km</strong></div>
+            <div class="track"><i style="--progress: 66%"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="meal-card">
+        <div class="section-head">
+          <div>
+            <span class="caption">AI meal scan</span>
+            <h2 id="meal-name">Salmon bowl</h2>
+          </div>
+          <div class="meal-emoji" id="meal-emoji">🍣</div>
+        </div>
+        <div class="macro-grid">
+          <div><span>Calories</span><strong id="calories">620</strong></div>
+          <div><span>Protein</span><strong id="protein">42g</strong></div>
+          <div><span>Carbs</span><strong id="carbs">58g</strong></div>
+          <div><span>Sodium</span><strong id="sodium">High</strong></div>
+        </div>
+      </section>
+
+      <section class="leader-card">
+        <div class="section-head">
+          <div>
+            <span class="caption">City rank</span>
+            <h2>Gold II</h2>
+          </div>
+          <strong>#1</strong>
+        </div>
+        <ol class="leader-list">
+          <li><span>01</span><strong>You</strong><em>18.4k</em></li>
+          <li><span>02</span><strong>Player 1</strong><em>17.9k</em></li>
+          <li><span>03</span><strong>Player 2</strong><em>16.7k</em></li>
+        </ol>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="App navigation">
+      <a class="active" href="#today">Today</a>
+      <a href="#race">Race</a>
+      <a href="#scan">Scan</a>
+      <a href="#rank">Rank</a>
+    </nav>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
